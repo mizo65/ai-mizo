@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-dark-border;
+  }
+  
+  body {
+    @apply bg-dark text-white overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl shadow-xl;
+  }
+  
+  .glass-input {
+    @apply bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-cyan-500 transition-all duration-300;
+  }
+  
+  .neon-glow {
+    @apply shadow-[0_0_15px_rgba(0, 229, 255, 0.5)] border-cyan-400/30;
+  }
+  
+  .chat-bubble-user {
+    @apply bg-gradient-to-r from-cyan-600 to-blue-600 text-white rounded-2xl rounded-tr-sm p-3 max-w-[80%] self-end;
+  }
+  
+  .chat-bubble-ai {
+    @apply glass-card p-3 max-w-[80%] self-start;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-600 hover:to-blue-600 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg shadow-cyan-500/30;
+  }
+  
+  .voice-wave {
+    @apply w-1 bg-cyan-400 rounded-full transition-all duration-75;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-card rounded-full;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-cyan-600/50 rounded-full hover:bg-cyan-500;
+}
